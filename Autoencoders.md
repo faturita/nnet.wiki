@@ -65,6 +65,12 @@ timeseed=1583150910
 
 Esta inicialización que se da en SIA (corregime Alan) es la tradicional de Hertz.  Consiste en inicializar los pesos entre [-1,1] uniforme y escalarlo por el el reciproco del cuadrado del fan-in (1/sqrt(fan-in)).
 
+https://github.com/faturita/nnet/blob/23918ce5932c7e014b6e7c8baf7743df32f63cd9/src/layeredNNet.c#L326-L342
+
+Con este toque efectivamente, converge, baja el RMS<0.01 y aprende todos los patrones.
+
+![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder2b.png)
+
 # 35x10x35
 
 Achico la capa oculta a 10 neuronas.
