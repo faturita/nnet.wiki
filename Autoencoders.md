@@ -24,14 +24,14 @@ timeseed=1583150910
 
 Primero arranco con una capa oculta de 35.  Puedo representar con eso todos los patrones ?
 
-![https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder1.png](Imagen)
+![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder1.png)
 
 El Accuracy en la recuperación de los 32 patrones es 100%.
 
 # 35x30x35
 Saco 5 neuronas en la capa oculta.
 
-![https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder2.png](Imagen)
+![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder2.png)
 
 El Accuracy en la recuperación de los 32 patrones baja a 96% (le pifia uno)
 
@@ -39,6 +39,7 @@ El Accuracy en la recuperación de los 32 patrones baja a 96% (le pifia uno)
 
 Achico la capa oculta a 10 neuronas.
 
-![https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder3.png](Imagen)
+
+![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder3.png)
 
 
