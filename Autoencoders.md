@@ -35,7 +35,10 @@ Saco 5 neuronas en la capa oculta.
 
 El Accuracy en la recuperación de los 32 patrones baja a 96% (le pifia uno)
 
-# 35x30x35
+# 35x10x35
+
+Achico la capa oculta a 10 neuronas.
+
 ![https://github.com/faturita/nnet/blob/master/images/autoencoder3.png](Imagen)
 
 
