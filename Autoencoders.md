@@ -2,6 +2,8 @@ El problema es el que está presentado en [1] y se denomina "Font Learning Probl
 
 La idea es construir un DEEP Autoencoder que lo comprima.
 
+La red está compuesta por una sola capa oculta, con tanh (bx) como función de activación.  b es 'delta.li' 
+
 ```
 layer.size=2
 layer.0=35
@@ -19,6 +21,8 @@ momentum=0.7
 rms.break=0.01
 timeseed=1583150910
 ```
+
+La actualización de la red es por "Vanilla Back Propagation" lo que representa elegir uno a uno los patrones al azar, calcular las salidas, retropropagar el error, calcular los dW y luego cambiar los valores de los pesos sinápticos.  
 
 # 35x35x35
 
