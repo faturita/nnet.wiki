@@ -71,7 +71,7 @@ Esta inicialización que se da en SIA (corregime Alan) es la tradicional de Hert
 
 https://github.com/faturita/nnet/blob/23918ce5932c7e014b6e7c8baf7743df32f63cd9/src/layeredNNet.c#L326-L342
 
-Con este toque efectivamente, converge, baja el RMS<0.01 y aprende todos los patrones.
+Con este toque efectivamente, converge, baja el RMS<0.01 y aprende todos los patrones en 859872 pasos.
 
 ![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder2b.png)
 
