@@ -1,6 +1,10 @@
 El problema es el que está presentado en [1] y se denomina "Font Learning Problem": tengo la codificación de las 26 letras del alfabeto más algunos símbolos adicionales, con lo que armo 32 patrones.  Cada uno corresponde a una matriz de 5x7, binaria, representando cada simbolo.
 
-**La idea es construir un DEEP Autoencoder que lo comprima.**
+**La idea 1 es construir un DEEP Autoencoder que lo comprima.  Quitando neuronas intermedias. **
+
+**La idea 2 es ir agregando capas intermedias, teniendo cuidado en como entranar cada una.  Puedo hacer eso mismo llegando a 15 o 20 capas?**
+
+**La idea 3 es la más interesante.  Posteriormente quiero llegar a 2 neuronas en una capa más intermedia.  Y sobre esas dos neuronas, armar el espacio latente, moverme a un lugar no visitado, y ver si la red me puede generar una nueva letra.**
 
 Asumiendo que cada neurona me representa un bit, al menos con 5 neuronas debería poder cubrir este set completo.  La idea es entonces intentar llegar ahí.
 
