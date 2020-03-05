@@ -1,6 +1,8 @@
 El problema es el que está presentado en [1] y se denomina "Font Learning Problem": tengo la codificación de las 26 letras del alfabeto más algunos símbolos adicionales, con lo que armo 32 patrones.  Cada uno corresponde a una matriz de 5x7, binaria, representando cada simbolo.
 
-La idea es construir un DEEP Autoencoder que lo comprima.
+**La idea es construir un DEEP Autoencoder que lo comprima.**
+
+Asumiendo que cada neurona me representa un bit, al menos con 5 neuronas debería poder cubrir este set completo.  La idea es entonces intentar llegar ahí.
 
 La red está compuesta por una sola capa oculta, con tanh (bx) como función de activación.  b es 'delta.li'.  Todas las entradas a todas las neuronas tienen un bias de -1 fijo.  El parámetro 'delta.weight' es el learning factor.
 
