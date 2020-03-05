@@ -61,6 +61,10 @@ rms.break=0.1
 timeseed=1583150910
 ```
 
+## Fan-in Omega
+
+Esta inicialización que se da en SIA (corregime Alan) es la tradicional de Hertz.  Consiste en inicializar los pesos entre [-1,1] uniforme y escalarlo por el el reciproco del cuadrado del fan-in (1/sqrt(fan-in)).
+
 # 35x10x35
 
 Achico la capa oculta a 10 neuronas.
