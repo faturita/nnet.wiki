@@ -16,30 +16,66 @@ accuracy=0.4
 delta.li=0.05
 delta.weight=0.01
 momentum=0.7
-rms.break=0.1
+rms.break=0.01
 timeseed=1583150910
 ```
 
 # 35x35x35
 
-Primero arranco con una capa oculta de 35.  Puedo representar con eso todos los patrones ?
+Primero arranco con una capa oculta de 35.  ¿Puedo representar con eso todos los patrones ?
 
 ![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder1.png)
 
-El Accuracy en la recuperación de los 32 patrones es 100%.
+El Accuracy en la recuperación de los 32 patrones es 100%.  Se puede en 734240 pasos (RMS<0.01)
 
 # 35x30x35
 Saco 5 neuronas en la capa oculta.
 
 ![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder2.png)
 
-El Accuracy en la recuperación de los 32 patrones baja a 96% (le pifia uno)
+El Accuracy en la recuperación de los 32 patrones baja a 96% (le pifia uno).  Para que corte tuve que bajarle el (RMS<0.1)
+
+```
+layer.size=2
+layer.0=35
+layer.1=30
+layer.2=35
+log.filename=autoencoder.log
+log.input=input.dat
+log.output=output.dat
+pattern.filename=autoencoder.pattern.conf.image
+reply.factor=4000000
+accuracy=0.4
+delta.li=0.05
+delta.weight=0.01
+momentum=0.7
+rms.break=0.1
+timeseed=1583150910
+```
 
 # 35x10x35
 
 Achico la capa oculta a 10 neuronas.
 
-
 ![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder3.png)
 
+No puede bajar el RMS por debajo de 6, lo cuál da una recuperación efectiva de 13/32 patrones.
+
+```
+layer.size=2
+layer.0=35
+layer.1=10
+layer.2=35
+log.filename=autoencoder.log
+log.input=input.dat
+log.output=output.dat
+pattern.filename=autoencoder.pattern.conf.image
+reply.factor=4000000
+accuracy=0.4
+delta.li=0.05
+delta.weight=0.01
+momentum=0.7
+rms.break=0.1
+timeseed=1583150910
+```
 
