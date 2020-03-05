@@ -4,7 +4,9 @@ El problema es el que está presentado en [1] y se denomina "Font Learning Probl
 
 Asumiendo que cada neurona me representa un bit, al menos con 5 neuronas debería poder cubrir este set completo.  La idea es entonces intentar llegar ahí.
 
-La red está compuesta por una sola capa oculta, con tanh (bx) como función de activación.  b es 'delta.li'.  Todas las entradas a todas las neuronas tienen un bias de -1 fijo.  El parámetro 'delta.weight' es el learning factor.
+* La red está compuesta por una sola capa oculta, con tanh (bx) como función de activación.  b es 'delta.li'.  * Todas las entradas a todas las neuronas tienen un bias de -1 fijo.  
+* El parámetro 'delta.weight' es el learning factor, el eta.
+* La inicialización de los pesos es uniforme entre [-1,1].
 
 ```
 layer.size=2
