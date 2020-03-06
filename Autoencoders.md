@@ -107,6 +107,16 @@ timeseed=1583150910
 
 Recupera 24/32, por lo que hay que mejorar !!!
 
+## Heurísitica 1: Agregar ruído a los pesos.
+
+Si alcanza un millón de iteraciones, agregar ruído de U(0,0.1) a todos los pesos de la red.
+
+![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder6.png)
+
+No mejora, de hecho empeora un poco.  Pero si es claro que a la iteración un millón ya hay poco que hacer.
+
+
+
 
 # 35x10x35
 
