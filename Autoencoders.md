@@ -75,11 +75,38 @@ Con este toque efectivamente, converge, baja el RMS<0.01 y aprende todos los pat
 
 ![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder2b.png)
 
-# 35x20z35
+# 35x20x35
 
 Va bien.  Toma 2610208 pasos para llegar hasta RMS<0.01 y codea todos los patrones.
 
 ![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder4.png)
+
+# 35x15x35
+
+Aumento un poco el beta de la tanh para que converja más rápido.
+
+```
+layer.size=2
+layer.0=35
+layer.1=15
+layer.2=35
+log.filename=autoencoder.log
+log.input=input.dat
+log.output=output.dat
+pattern.filename=autoencoder.pattern.conf.image
+reply.factor=8000000
+accuracy=0.4
+delta.li=0.2
+delta.weight=0.01
+momentum=0.7
+rms.break=0.01
+timeseed=1583150910
+```
+
+![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder5.png)
+
+Recupera 24/32, por lo que hay que mejorar !!!
+
 
 # 35x10x35
 
