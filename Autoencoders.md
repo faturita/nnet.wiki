@@ -75,6 +75,12 @@ Con este toque efectivamente, converge, baja el RMS<0.01 y aprende todos los pat
 
 ![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder2b.png)
 
+# 35x20z35
+
+Va bien.  Toma 2610208 pasos para llegar hasta RMS<0.01 y codea todos los patrones.
+
+![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder4.png)
+
 # 35x10x35
 
 Achico la capa oculta a 10 neuronas.
