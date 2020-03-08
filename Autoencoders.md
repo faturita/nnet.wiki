@@ -127,7 +127,7 @@ Empeora 17/32.
 
 ## Heurística 3: Per [3] cambio el esquema de inicializacion según "Xavier initialization" (sic) que es: U(0, sqrt(6)/sqrt(fanin+fanout).
 
-![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder7.png)
+![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder8.png)
 
 Igual, 24/32.
 
