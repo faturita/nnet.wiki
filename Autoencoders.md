@@ -1,3 +1,6 @@
+En el libro de Herz ya se identifican como encoders auto-asociativos.  Su utilidad estaba muy enfocada en la capacidad de compresión, con un punto de vista muy de teoría de la información.
+
+
 El problema es el que está presentado en [1] y se denomina "Font Learning Problem": tengo la codificación de las 26 letras del alfabeto más algunos símbolos adicionales, con lo que armo 32 patrones.  Cada uno corresponde a una matriz de 5x7, binaria, representando cada simbolo.
 
 **La idea 1 es construir un DEEP Autoencoder que lo comprima.  Quitando neuronas intermedias.**
