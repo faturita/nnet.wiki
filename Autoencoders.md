@@ -112,11 +112,11 @@ Recupera 24/32, por lo que hay que mejorar !!!
 
 ## Heurísitica 1: Agregar ruído a los pesos.
 
-Si alcanza un millón de iteraciones, agregar ruído de U(0,0.1) a todos los pesos de la red.
+Si alcanza un millón de iteraciones, agregar ruído de U(0,0.1) a todos los pesos de la red.  Esto es similar a lo propuesto en [1].
 
 ![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder6.png)
 
-No mejora, de hecho empeora un poco.  Pero si es claro que a la iteración un millón ya hay poco que hacer.
+No mejora, de hecho empeora un poco.  Pero sí es claro que a la iteración un millón ya hay poco que hacer.
 
 ## Heurísitca 2: Per [2] cambio la salida deseada binaria para que se clave en -0.8 y 0.8 en vez de -1,1
 
