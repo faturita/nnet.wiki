@@ -157,3 +157,8 @@ rms.break=0.1
 timeseed=1583150910
 ```
 
+# Referencias
+
+[1]
+[2]
+[3] Gloriot, Bengio, "Understanding the difficulty of training deep feedforward neural networks", 2010
