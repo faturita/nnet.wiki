@@ -159,6 +159,7 @@ timeseed=1583150910
 
 # Referencias
 
-[1]
-[2]
+[1] Plagianakos, "An Improved Backpropagation Method with Adaptive Learning Rate", 1998
+[2] LeCunn, Klaus Robert Muller, "Efficient BackProp", 1998
 [3] Gloriot, Bengio, "Understanding the difficulty of training deep feedforward neural networks", 2010
+[4] 
