@@ -21,6 +21,21 @@ Los pesos originalmente están orientados en un círculo.  Las entradas son las 
 
 Luego, mediante una regla de actualización que sólo altera los vecinos en base al índice del array:
 
+```
+            if ((s != winner) && ( (abs (s - winner) <= 10)
+                || (abs (s + winner - Di[1]) <= 10) ) )
+```
+
+y la actualización de los pesos de los vecinos es:
+
+```
+                   *(W[0] + s * Di[0] + i) +=
+                        (
+                         (1.0 / (100.0 * abs(s - winner))) *
+                         (E[0][i] - *(W[0] + s * Di[0] + i))
+                        );
+```
+
 ![Inicial](https://raw.githubusercontent.com/faturita/nnet/master/images/kohonen4.png)
 
 # Más info:
