@@ -1,3 +1,5 @@
+# Clustering
+
 Los pesos sinápticos se inicializan al azar entre -1 y 1.
 
 ![Pesos](https://raw.githubusercontent.com/faturita/nnet/master/images/kohonen0.png)
@@ -9,3 +11,15 @@ La entrada corresponde a patrones que están claramente estructurados en tres cl
 Luego del entrenamiento, los pesos buscan mapear el espacio representado por las entradas de la manera más regular posible.
 
 ![Pesos](https://raw.githubusercontent.com/faturita/nnet/master/images/kohonen2.png)
+
+# TSP Solving
+La red de Kohonen se puede utilizar también para resolver el TSP.
+
+Los pesos originalmente están orientados en un círculo.  Las entradas son las ciudades.
+
+![Inicial](https://raw.githubusercontent.com/faturita/nnet/master/images/kohonen3.png)
+
+Luego, mediante una regla de actualización que sólo altera los vecinos en base al índice del array:
+
+![Inicial](https://raw.githubusercontent.com/faturita/nnet/master/images/kohonen4.png)
+
