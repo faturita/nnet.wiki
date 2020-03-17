@@ -23,3 +23,6 @@ Luego, mediante una regla de actualización que sólo altera los vecinos en base
 
 ![Inicial](https://raw.githubusercontent.com/faturita/nnet/master/images/kohonen4.png)
 
+# Más info:
+* https://diego.codes/post/som-tsp/ 
+
