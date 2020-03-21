@@ -140,7 +140,7 @@ Igual, 24/32.
 
 ![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder9.png)
 
-Con este cambio, demora más, pero mejora a 29/32.
+Con este cambio, demora más, pero mejora a 29/32.  En varias corridas cambiando la semilla convergió completamente.  (La semilla queda fija siempre en todos los ejemplos para reproducirlos).
 
 
 # 35x10x35
