@@ -75,7 +75,7 @@ timeseed=1583150910
 
 ## Fan-in Omega
 
-Esta inicialización que se da en SIA (corregime Alan) es la tradicional de Hertz.  Consiste en inicializar los pesos entre [-1,1] uniforme y escalarlo por el el reciproco del cuadrado del fan-in (1/sqrt(fan-in)).
+Esta inicialización que se da en SIA es la tradicional de Hertz.  Consiste en inicializar los pesos entre [-1,1] uniforme y escalarlo por el el reciproco del cuadrado del fan-in (1/sqrt(fan-in)).
 
 https://github.com/faturita/nnet/blob/23918ce5932c7e014b6e7c8baf7743df32f63cd9/src/layeredNNet.c#L326-L342
 
