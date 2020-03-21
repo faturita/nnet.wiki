@@ -131,6 +131,13 @@ Empeora 17/32.
 
 Igual, 24/32.
 
+## Batch:  Cambio el código para que utilice actualización batch de la red.  Las entradas se seleccionan completas shuffleadas, se actualizan los cambios sobre los pesos que se actualizan completamente al finalizar el batch.
+
+![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder9.png)
+
+Con este cambio, demora más, pero mejora a 29/32.
+
+
 # 35x10x35
 
 Achico la capa oculta a 10 neuronas.
