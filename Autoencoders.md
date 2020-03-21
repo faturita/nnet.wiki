@@ -1,4 +1,9 @@
+Los autoencoders son redes neuronales feed forward donde la salida final de la red, es entrada para una segunda red, que pasa de menor cantidad de neuronas hasta la misma dimensión de la entrada original.  Se entranan de manera no supervisada, donde se pone el patrón de entradad como salida esperada de la red.
+El chiste, es que al reducir las neuronas que quedan en las capas intermedias, en el espacio latente, se implementa un sistema de compresión, una vez que la red aprende todos los patrones.
+
 En el libro de Herz ya se identifican como encoders auto-asociativos.  Su utilidad estaba muy enfocada en la capacidad de compresión, con un punto de vista muy de teoría de la información.
+
+Tienen muchísimas utilidades, y son además uno de los mecanismos utilizados para hacer Generación.
 
 
 El problema es el que está presentado en [1] y se denomina "Font Learning Problem": tengo la codificación de las 26 letras del alfabeto más algunos símbolos adicionales, con lo que armo 32 patrones.  Cada uno corresponde a una matriz de 5x7, binaria, representando cada simbolo.
