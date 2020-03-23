@@ -156,6 +156,8 @@ Lo bajo entonces rápido a
 
 que era el que me importaba ahora.
 
+Demora 697 s, unos 10 minutos y acierta 30/32 patrones.
+
 # 35x10x35
 
 Achico la capa oculta a 10 neuronas.
@@ -187,4 +189,4 @@ timeseed=1583150910
 * [1] Plagianakos, "An Improved Backpropagation Method with Adaptive Learning Rate", 1998
 * [2] LeCunn, Klaus Robert Muller, "Efficient BackProp", 1998
 * [3] Gloriot, Bengio, "Understanding the difficulty of training deep feedforward neural networks", 2010
-* [4] 
+* [4] https://people.sc.fsu.edu/~jburkardt/cpp_src/praxis/praxis.html
