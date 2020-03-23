@@ -142,6 +142,19 @@ Igual, 24/32.
 
 Con este cambio, demora más, pero mejora a 29/32.  En varias corridas cambiando la semilla convergió completamente.  (La semilla queda fija siempre en todos los ejemplos para reproducirlos).
 
+# 35x30x35
+
+Reseteo el esquema y pruebo el método de Powel[5].  Lo que este método hace es estimar los pesos en base a un problema de minimización de la función del cálculo del error (rms).
+
+![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder10.png)
+
+Demora 301 segundos.
+
+Lo bajo entonces rápido a 
+
+# 35x15x35
+
+que era el que me importaba ahora.
 
 # 35x10x35
 
