@@ -142,22 +142,6 @@ Igual, 24/32.
 
 Con este cambio, demora más, pero mejora a 29/32.  En varias corridas cambiando la semilla convergió completamente.  (La semilla queda fija siempre en todos los ejemplos para reproducirlos).
 
-# 35x30x35
-
-Reseteo el esquema y pruebo el método de Powel[5].  Lo que este método hace es estimar los pesos en base a un problema de minimización de la función del cálculo del error (rms).
-
-![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder10.png)
-
-Demora 301 segundos.
-
-Lo bajo entonces rápido a 
-
-# 35x15x35
-
-que era el que me importaba ahora.
-
-Demora 697 s, unos 10 minutos y acierta 30/32 patrones.
-
 # 35x10x35
 
 Achico la capa oculta a 10 neuronas.
@@ -183,6 +167,42 @@ momentum=0.7
 rms.break=0.1
 timeseed=1583150910
 ```
+
+# 35x30x35
+
+Reseteo el esquema y pruebo el método de Powel[5].  Lo que este método hace es estimar los pesos en base a un problema de minimización de la función del cálculo del error (rms).
+
+![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder10.png)
+
+Demora 301 segundos.
+
+Lo bajo entonces rápido a 
+
+# 35x15x35
+
+que era el que me importaba ahora.
+
+Demora 697 s, unos 10 minutos y acierta 30/32 patrones.
+
+# 35x5x35
+
+Incluso con el método de Powell no hay caso, y no es posible que la performance suba del 5/35 patrones.  
+
+## Heurística 4: Cambio la función de activación por beta=2, beta tanh(2 * x).  Cambio también la función a minimizar por sqrt( sum ( error^2 ) ).
+
+Da un poco mejor y alcanza 10/35, pero se clava asintóticamente y aún dandole más espacio al Powell (disminuyendo la tolerancia, buscando que sea más preciso) demora mucho y se mantiene dentro de esos valores.
+
+# 35x10x5x35
+
+Bien!!!! En 1767 s converge a menor de 0.01 de RMS y aprende los 35/35 patrones.  En algún punto la red estaba muy trabada con tan pocas capas.  Agregando más capas intermedias, puede encontrar de manera más precisa los pesos para que converja y además lo hace relativamente rápido.  
+ 
+![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder11.png)
+
+# 35x10x2x35
+
+Bueno esta es la prueba final. 
+ 
+![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder12.png)
 
 # Referencias
 
