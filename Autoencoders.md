@@ -200,9 +200,15 @@ Bien!!!! En 1767 s converge a menor de 0.01 de RMS y aprende los 35/35 patrones.
 
 # 35x10x2x35
 
-Bueno esta es la prueba final. 
+Bajandole a 2 no converje.  
+
+# 35x10x2x10x35
+
+Agrego una capa más y lo que se ve en principio es que demora mucho más cada paso (más pesos para actualizar).
  
 ![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder12.png)
+
+En 1h y 6 m alcanza 18/32 de exito en recuperar los patrones originales.
 
 # Referencias
 
