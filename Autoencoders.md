@@ -192,9 +192,36 @@ Incluso con el método de Powell no hay caso, y no es posible que la performance
 
 Da un poco mejor y alcanza 10/35, pero se clava asintóticamente y aún dandole más espacio al Powell (disminuyendo la tolerancia, buscando que sea más preciso) demora mucho y se mantiene dentro de esos valores.
 
-# 35x10x5x35
+# 35x5x35x35
 
-Bien!!!! En 1767 s converge a menor de 0.01 de RMS y aprende los 35/35 patrones.  En algún punto la red estaba muy trabada con tan pocas capas.  Agregando más capas intermedias, puede encontrar de manera más precisa los pesos para que converja y además lo hace relativamente rápido.  
+Bien!!!! En 1767 s converge a menor de 0.01 de RMS y aprende los 32/32 patrones.  En algún punto la red estaba muy trabada con tan pocas capas.  Agregando más capas intermedias, puede encontrar de manera más precisa los pesos para que converja y además lo hace relativamente rápido. La capa de 35 posterior hace diferencia, no entiendo bien por qué razón. 
+
+```
+layer.size=3
+layer.0=35
+layer.1=5
+layer.2=35
+layer.3=35
+log.filename=autoencoder.log
+log.input=input.dat
+log.output=output.dat
+pattern.filename=autoencoder.pattern.conf.image
+reply.factor=80000000
+accuracy=0.4
+delta.li=0.2
+delta.weight=0.01
+momentum=0.7
+rms.break=0.01
+timeseed=1583150910
+```
+
+Los parámetros del optimizador son         
+
+```
+        // t is tolerance, h step size.
+        double t0 =				0.001;
+        double h0 =				0.0001;
+```
  
 ![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder11.png)
 
