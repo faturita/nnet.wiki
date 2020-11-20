@@ -7,6 +7,8 @@ _Variational Inference is used for calculating the posterior which is otherwise 
 Tanmoy Mukherjee
 
 
+* Chapter 21 from Murphy, "ML A Probabilistic Perspective"
+
 * High Level Explanation http://www.cs.jhu.edu/~jason/tutorials/variational.html
 * Graphical Models, Exponential Families, and Variational Inference, Michael Jordan
 * Emtiyaz's, Variational EM Algorithms for Correlated Topic Models
