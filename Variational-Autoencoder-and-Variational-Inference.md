@@ -1,5 +1,7 @@
 Variational Inference is a key topic in ML/DL/AI, with tremendous connections across several other fields.  This is a personal note-taking procedure to grab it, because I think I have obtained a lot of material.
 
+One thing that I found very frequently is that every complex thing, has a very clear path that I, myself, can traverse to understand it, or to have a way to understand it, in a step by step fashion.
+
 
 _Variational Inference is used for calculating the posterior which is otherwise hard to calculate exactly. Without putting much equations variational methods try to pick a family of distributions over latent variables with its own variational parameters. The idea is to choose the parameters such that the parameters are close to the posterior of interest by minimizing the KL divergence between the two distributions._
 Tanmoy Mukherjee
