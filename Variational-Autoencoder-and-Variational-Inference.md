@@ -30,3 +30,4 @@ Tanmoy Mukherjee
 * https://arxiv.org/pdf/1906.02691.pdf
 * https://arxiv.org/pdf/1312.6114.pdf
 * https://arxiv.org/pdf/1606.05908.pdf
+* https://interestingengineering.com/neuroelectrics
