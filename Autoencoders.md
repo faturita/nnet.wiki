@@ -115,7 +115,9 @@ timeseed=1583150910
 
 Recupera 24/32, por lo que hay que mejorar !!!
 
-## Heurísitica 1: Agregar ruído a los pesos.
+## Heurísitica 1
+
+Consiste en agregar ruído a los pesos sinápticos.
 
 Si alcanza un millón de iteraciones, agregar ruído de U(0,0.1) a todos los pesos de la red.  Esto es similar a lo propuesto en [1].
 
@@ -123,20 +125,27 @@ Si alcanza un millón de iteraciones, agregar ruído de U(0,0.1) a todos los pes
 
 No mejora, de hecho empeora un poco.  Pero sí es claro que a la iteración un millón ya hay poco que hacer.
 
-## Heurísitca 2: Per [2] cambio la salida deseada binaria para que se clave en -0.8 y 0.8 en vez de -1,1
+## Heurísitca 2
+
+Per [2] cambio la salida deseada binaria para que se clave en -0.8 y 0.8 en vez de -1,1
+
 
 ![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder7.png)
 
 Empeora 17/32.
 
 
-## Heurística 3: Per [3] cambio el esquema de inicializacion según "Xavier initialization" (sic) que es: U(0, sqrt(6)/sqrt(fanin+fanout).
+## Heurística 3
+
+Per [3] cambio el esquema de inicializacion según "Xavier initialization" (sic) que es: U(0, sqrt(6)/sqrt(fanin+fanout).
 
 ![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder8.png)
 
 Igual, 24/32.
 
-## Batch:  Cambio el código para que utilice actualización batch de la red.  Las entradas se seleccionan completas shuffleadas, se actualizan los cambios sobre los pesos que se actualizan completamente al finalizar el batch.
+## Batch
+
+Cambio el código para que utilice actualización batch de la red.  Las entradas se seleccionan completas shuffleadas, se actualizan los cambios sobre los pesos que se actualizan completamente al finalizar el batch.
 
 ![RMS](https://raw.githubusercontent.com/faturita/nnet/master/images/autoencoder9.png)
 
@@ -188,7 +197,9 @@ Demora 697 s, unos 10 minutos y acierta 30/32 patrones.
 
 Incluso con el método de Powell no hay caso, y no es posible que la performance suba del 5/35 patrones.  
 
-## Heurística 4: Cambio la función de activación por beta=2, beta tanh(2 * x).  Cambio también la función a minimizar por sqrt( sum ( error^2 ) ).
+## Heurística 4
+
+Cambio la función de activación por beta=2, beta tanh(2 * x).  Cambio también la función a minimizar por sqrt( sum ( error^2 ) ).
 
 Da un poco mejor y alcanza 10/35, pero se clava asintóticamente y aún dandole más espacio al Powell (disminuyendo la tolerancia, buscando que sea más preciso) demora mucho y se mantiene dentro de esos valores.
 
