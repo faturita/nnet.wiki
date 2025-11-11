@@ -237,9 +237,37 @@ Agrego una capa más y lo que se ve en principio es que demora mucho más cada p
 
 En 1h y 6 m alcanza 18/32 de exito en recuperar los patrones originales.
 
+
+# Refactoring
+
+Reescribo el código aislando lo escencial para el MLP modo autoencoder.  Y le agrego
+
+* Actualización por el batch entero
+* Dropout
+* Cambio la función de activación a softsign x/(1+|x|) [5].
+
+# 35x10x2x10x35
+
+Con la nueva implementación converge a todos los patrones sin errores.  Corta en 26.000.000 de iteraciones cuando el RMS baja de 0.01 (converjencia perfecta).
+
+```
+Success 32/32 rate:     1.0000
+OKs: 1120, 1120
+Seed: 1762810527
+Tries: 26154688
+Final RMS: 0.0100000864
+Final Eta: 0.000010
+1-Bit error success 32/32 rate:     1.0000
+Elapsed time 6818 [s] (    113.63 [min])
+``` 
+
+<img width="624" height="467" alt="image" src="https://github.com/user-attachments/assets/a74d31f9-9a8d-4902-811a-f18d76517620" />
+
+
 # Referencias
 
 * [1] Plagianakos, "An Improved Backpropagation Method with Adaptive Learning Rate", 1998
 * [2] LeCunn, Klaus Robert Muller, "Efficient BackProp", 1998
 * [3] Gloriot, Bengio, "Understanding the difficulty of training deep feedforward neural networks", 2010
 * [4] https://people.sc.fsu.edu/~jburkardt/cpp_src/praxis/praxis.html
+* [5] Marcu, D. C., & Grava, C. (2021, June). The impact of activation functions on training and performance of a deep neural network. In 2021 16th International Conference on Engineering of Modern Electric Systems (EMES) (pp. 1-4). IEEE.
